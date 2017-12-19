@@ -74,3 +74,5 @@
 </tr>
 </tbody>
 </table>
+
+[Datasheet Download](http://www.roundsolutions.com/media/pdf/PCB-PP-HAUPT_EN%20Datasheet_PingPong_v1.5.pdf)
