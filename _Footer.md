@@ -1,1 +1,0 @@
-http://www.roundsolutions.com/en/pingpong/
